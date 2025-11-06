@@ -1,0 +1,5 @@
+
+
+
+# whenever shchema.prisma changed need to migrate to make new sql schema : 
+  - command : npx prisma migrate dev --name password_field_changed

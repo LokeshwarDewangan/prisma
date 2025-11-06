@@ -1,0 +1,33 @@
+# Node modules
+node_modules
+
+# Build output
+dist
+build
+coverage
+
+# Prisma generated files
+prisma/generated
+prisma/migrations
+
+# Environment and config files
+.env
+.env.*
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Logs and system files
+*.log
+.DS_Store
+
+# TypeScript incremental cache
+*.tsbuildinfo
+
+# Public or static assets (if you have them)
+public
+uploads
+
+# Optional — ignore database seed files or temp scripts
+scripts/
+tmp/
